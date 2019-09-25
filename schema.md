@@ -24,8 +24,9 @@
 | category     | string     | not null                       |
 | type         | string     | not null                       |
 | date         | string     | not null                       |
+| paid         | boolean    | not null                       |
 | refund       | boolean    | not null                       |
-| price        | integer    | not null                       |
+| price        | integer    |                       |
 | created_at   | datetime   | not null                       |
 | updated_at   | datetime   | not null                       |
 
