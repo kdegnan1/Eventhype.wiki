@@ -2,7 +2,7 @@
 
 Eventhype is a clone of Eventbrite, which is a platform for people to create, share, find and attend events. 
 
-**1. Hosting on Heroku(10/01/2019)**
+**1. Hosting on Heroku(10/01/2019)
 
 **2. User Auth, guest/demo login(10/01/2019), 2 days**
   * Users sign in, sing out, log in
