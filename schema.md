@@ -28,7 +28,7 @@
 | created_at   | datetime   | not null                       |
 | updated_at   | datetime   | not null                       |
 
-#event likes
+# event likes
 
 | column names | data types | details               |
 |--------------|------------|-----------------------|
@@ -36,7 +36,7 @@
 | user_id      | integer    | not null, indexed     |
 | event_id     | integer    | not null, indexed     |
 
-#event registrations
+# event registrations
 
 | column names | data types | details               |
 |--------------|------------|-----------------------|
