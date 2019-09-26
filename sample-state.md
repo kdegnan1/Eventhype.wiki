@@ -1,3 +1,4 @@
+``` rb
 {
     entities: {
         events: {
@@ -68,3 +69,4 @@
         },
         session: { currentUserId: 25 }
 }
+```
