@@ -8,7 +8,7 @@ Components:
 Following routes defined in App: 
 
 * '/'
-  *Splash
+  * Splash
 * /login
   * SessionForm
 * /signup 
