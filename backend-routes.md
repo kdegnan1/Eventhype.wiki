@@ -22,4 +22,4 @@
 * DELETE /api/events/:event_id/likes - unlike an event 
 
 ## register
-*POST /api/events/:event_id/register - register to go to event 
+* POST /api/events/:event_id/register - register to go to event 
