@@ -39,16 +39,6 @@
                 eventsMadeId: [2], 
             } 
         }, 
-        eventLikes: {
-            10: {
-                userId: --, 
-                eventId: --, 
-            }, 
-            13: {
-                userId: --, 
-                eventId: --, 
-            }
-        }, 
         eventRegistration: {
             10: {
                 userId: --, 
