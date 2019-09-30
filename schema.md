@@ -22,7 +22,6 @@
 | location     | string     | not null                       |
 | description  | string     | not null                       |
 | category     | string     | not null                       |
-| date         | string     | not null                       |
 | price        | integer    |                                |
 | start_date   | integer    |                                | 
 | end_date     | integer    |                                |
