@@ -7,11 +7,12 @@
                 creator_id: 13,
                 title: ----, 
                 description: -----, 
-                category: ----, 
-                start_date: -----, 
-                end_date: -----,
+                category: ----,
                 date: ----,  
                 price: 24, 
+                start_date: -----, 
+                end_date: -----,
+                attendeeIds: [3, 6]
             }, 
             2: {
                 id: 2, 
@@ -23,6 +24,7 @@
                 price: 0, 
                 start_date: -----, 
                 end_date: -----,
+                attendeeIds: [3, 6]
             } 
         },
         users: {
@@ -30,11 +32,13 @@
                 id: 13, 
                 username: ----, 
                 eventsMadeId: [1], 
+                registeredEventIds: [1, 2]
             }, 
             24: {
                 id: 24, 
                 username: ----, 
                 eventsMadeId: [2], 
+                registeredEventIds: [24, 2]
             } 
         }
     }
