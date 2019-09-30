@@ -8,11 +8,10 @@
                 title: ----, 
                 description: -----, 
                 category: ----, 
-                type: -----, 
-                date: ----, 
-                paid: true, 
+                start_date: -----, 
+                end_date: -----,
+                date: ----,  
                 price: 24, 
-                refund: false, 
             }, 
             2: {
                 id: 2, 
@@ -20,11 +19,10 @@
                 title: ----, 
                 description: -----, 
                 category: ----, 
-                type: -----, 
-                date: ----, 
-                paid: false, 
+                date: ----,  
                 price: 0, 
-                refund: true, 
+                start_date: -----, 
+                end_date: -----,
             } 
         },
         users: {
@@ -38,17 +36,7 @@
                 username: ----, 
                 eventsMadeId: [2], 
             } 
-        }, 
-        eventRegistration: {
-            10: {
-                userId: --, 
-                eventId: --, 
-            }, 
-            13: {
-                userId: --, 
-                eventId: --, 
-            }
-        }, 
+        }
     }
         ui: {
             loading: true/false
