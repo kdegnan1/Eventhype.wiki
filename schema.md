@@ -23,9 +23,9 @@
 | description  | string     | not null                       |
 | category     | string     | not null                       |
 | date         | string     | not null                       |
-| paid         | boolean    | not null                       |
-| refund       | boolean    | not null                       |
 | price        | integer    |                                |
+| start_date   | integer    |                                | 
+| end_date     | integer    |                                |
 | created_at   | datetime   | not null                       |
 | updated_at   | datetime   | not null                       |
 | image_url    | string     |                                |
@@ -39,6 +39,4 @@
 | user_id      | integer    | not null, indexed     |
 | event_id     | integer    | not null, indexed     |
 | timestamps   | timestamp  | not null              |
-
-
 
