@@ -8,6 +8,7 @@
                 organizer: ----, 
                 title: ----, 
                 description: -----, 
+                location: -----, 
                 event_type: ----, 
                 category: ----,  
                 price: 24, 
