@@ -18,13 +18,17 @@
 |--------------|------------|--------------------------------|
 | id           | integer    | not null, primary key          |
 | creator_id   | integer    | not null, indexed, foreign key |
+| organizer    | string     | not null                       |
 | title        | string     | not null                       |
 | location     | string     | not null                       |
 | description  | string     | not null                       |
+| event_type   | string     | not null                       |
 | category     | string     | not null                       |
 | price        | integer    |                                |
 | start_date   | integer    |                                | 
+| start_time   | integer    |                                | 
 | end_date     | integer    |                                |
+| end_time     | integer    |                                |
 | created_at   | datetime   | not null                       |
 | updated_at   | datetime   | not null                       |
 | image_url    | string     |                                |
