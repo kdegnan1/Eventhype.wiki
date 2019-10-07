@@ -5,23 +5,29 @@
             1: {
                 id: 1, 
                 creator_id: 13,
+                organizer: ----, 
                 title: ----, 
                 description: -----, 
                 category: ----,  
                 price: 24, 
                 start_date: -----, 
+                start_time: -----, 
                 end_date: -----,
+                end_time: -----,
                 attendeeIds: [3, 6]
             }, 
             2: {
                 id: 2, 
                 creator_id: 24, 
+                organizer: ----, 
                 title: ----, 
                 description: -----, 
                 category: ----, 
                 price: 0, 
-                start_date: -----, 
+                start_date: -----,
+                start_time: -----, 
                 end_date: -----,
+                end_time: -----,
                 attendeeIds: [3, 6]
             } 
         },
