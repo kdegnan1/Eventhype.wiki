@@ -13,8 +13,8 @@ Eventhype is a clone of Eventbrite, which is a platform for people to create, sh
   * User can create/edit/delete own events (must be logged in)
   * User can view event show pages
 
-**4. Registration/Tickets(10/05/2019), 2 days**
-  * User can Register/Buy tickets to event
+**4. Registration(10/05/2019), 2 days**
+  * User can Register to event
 
 **5. Categories(10/07/2019), 2 days**
   * Filter events by category on home page (bonus? part of search?)
